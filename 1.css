@@ -1,0 +1,440 @@
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root { 
+   --primarycolor:#dddd3a;
+   --secondarycolor:#d85959;
+   --lightcolor:#8fe7d2;
+   --bgcolor-1:rgba(123, 217, 142, 0.468);
+   --bgcolor-2:#6a3e91;
+   --paddeng:8%
+}
+body{
+   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+   "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+   "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* -------------------lines----------------------- */
+
+
+html
+    {
+        font-family: 'Josefin Sans', sans-serif;
+        font-size: 16px;
+        color: #000000
+        
+}
+
+h1{
+    font-size: 3.00rem;
+    margin: 1.7rem;
+}
+
+h2
+    {
+        font-size: 2.2em;
+        letter-spacing: 0.12rem;
+        cursor: pointer;
+}
+
+h3{
+    font-size:  1.5rem;
+    margin: 3.5rem;
+}
+
+h4{
+    font-size: 1.25rem;
+    letter-spacing: 0.12;
+    color: var(--bgcolor-2);
+}
+
+h5{
+   font-size: 1.37rem;
+   margin-bottom: 1.5rem;
+   letter-spacing: 2px;
+}
+
+span{ 
+     font-weight: lighter;
+    color:rgb(40, 72, 255)
+}
+
+p{
+    color: var(--secondarycolor);
+    letter-spacing: 1px;
+    line-height: 1.8rem;
+    font-size: 1rem;
+}
+
+/* --------------------2-------------------- */
+header {
+    background-color: #a2e56e;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    padding-right: 50px;
+    padding-left: 50px;
+
+}
+.logo {
+    text-decoration: none;
+    color: rgb(246, 255, 0);
+    font-weight: 700;
+    font-size: 1.8em;
+
+
+}
+.navigation a {
+    text-decoration: none;
+    color: rgba(252, 252, 252, 0.91);
+    font-weight: 500;
+    font-size: 0.9em;
+    padding-left: 20px;
+    
+}
+.navigation a:hover {
+    color: #9f52c6cc;
+}
+
+/* --------------------2-------------------- */
+
+section {
+    padding: 250px 150px;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(imgs/21.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.main h2 {
+    color: #f6f6f6;;
+    font-size: 1.6em;
+    font-weight: 900;
+    text-transform: uppercase;
+
+}
+
+.main-btn {
+    color: #000000;
+    background-color: #f6f6f6;;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 200;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    border-radius: 15px;
+    margin-bottom: 0.1px;
+    transition: 0.9s ease;
+}
+
+.main-btn:hover {
+    background-color: rgb(47, 46, 46);
+    transform: scale(1.1);
+
+}
+
+.social-icons a {
+    color: #f6f6f6;
+    font-size: 1.7em;
+    padding-right: 30px;
+
+}
+
+/* ---------------------3-------------------------- */
+
+.about-background .about-me {
+   width: 82%;
+   background-color: white;
+   height: 600px;
+   position: relative;
+   /* position: absolute; */
+   margin-top: 70px;
+   margin-left: 9%;
+   box-shadow: 10px -5px -10px rgba(0, 0, 0, 3);
+   padding-bottom: 50px;
+}
+
+.about-background .about-me .right-part {
+   width: 50%;
+   /* height: 825px; */
+   background-color: white;
+   position: absolute;
+   top: 70px;
+   right: 0;
+}
+
+.right-part-b {
+   padding-left: 10px;
+}
+
+.about-background .about-me .right-part .right-part-a {
+   text-decoration: none;
+   font-size: 2rem;
+   position: relative;
+   color: #1e1e1e;
+   /* font-size: 40px; */
+}
+
+.about-background .about-me .right-part .right-part-b {
+   display: block;
+   color: #f6f6f6;
+   text-align: left;
+   font-size: 1.25rem;
+   font-weight: 300;
+   padding-bottom: 30px;
+   margin-top: 0;
+   margin-bottom: 1 rem;
+   letter-spacing: 0.5px;
+   color: #4e4e4e;
+}
+
+.about-background .about-me .left-part {
+   width: 50%;
+   background-color: white;
+   position: absolute;
+   top: 70px;
+   left: 0;
+}
+
+.about-background .about-me .left-part .left-p-1 {
+   width: 100%;
+   height: 20%;
+   background-color: white;
+   display: flex;
+}
+
+.about-background .about-me .left-part .left-p-1 .left-p-1-img {
+   border-radius: 10px;
+   width: 350px;
+   height: 220px;
+
+   padding-left: 55px;
+   padding-right: 20px;
+}
+
+.about-background .about-me .left-part .left-p-1 .left-p-1-ul {
+   list-style-type: none;
+   margin-left: 20px;
+}
+
+.about-background .about-me .left-part .left-p-1 .left-p-1-ul .left-p-1-li {
+   padding-bottom: 20px;
+   display: block;
+   font-size: 16px;
+   font-weight: 600;
+}
+
+span {
+   font-weight: lighter;
+   color: red;
+}
+
+.about-background .about-me .left-part .left-p-2 {
+   width: 85%;
+   height: 80%;
+   background-color: white;
+   margin: 15px 5% 0 10%;
+}
+
+.about-background .about-me .left-part .left-p-2 p {
+   font-size: 20px;
+   margin-bottom: 20px;
+}
+
+/* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx */
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-html {
+   width: 100%;
+   height: 40px;
+   background-color: white;
+   position: relative;
+   margin-bottom: 20px;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-html #html {
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-html #no1-html {
+   position: absolute;
+   top: 0;
+   right: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .per-html {
+   width: 100%;
+   height: 10px;
+   background-color: rgb(205, 225, 248);
+   position: absolute;
+   bottom: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-html .per-html #remain-html {
+   width: 85%;
+   height: 10px;
+   background-color: rgb(0, 120, 255);
+}
+
+/* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx */
+.about-background .about-me .left-part .left-p-2 .left-p-2-css3 {
+   width: 100%;
+   height: 40px;
+   background-color: transparent;
+   position: relative;
+   margin-bottom: 20px;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-css3 #css3 {
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-css3 #no2-css3 {
+   position: absolute;
+   top: 0;
+   right: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .per-css3 {
+   width: 100%;
+   height: 10px;
+   background-color: rgb(205, 225, 248);
+   position: absolute;
+   bottom: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-css3 .per-css3 #remain-css3 {
+   width: 75%;
+   height: 10px;
+   background-color: rgb(0, 120, 255);
+}
+
+
+
+/* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx */
+.about-background .about-me .left-part .left-p-2 .left-p-2-javascript {
+   width: 100%;
+   height: 40px;
+   background-color: white;
+   position: relative;
+   margin-bottom: 20px;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-javascript #javascript {
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-javascript #no4-javascript {
+   position: absolute;
+   top: 0;
+   right: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .per-javascript {
+   width: 100%;
+   height: 10px;
+   background-color: rgb(205, 225, 248);
+   position: absolute;
+   bottom: 0;
+}
+
+.about-background .about-me .left-part .left-p-2 .left-p-2-javascript .per-javascript #remain-javascript {
+   width: 90%;
+   height: 10px;
+   background-color: rgb(0, 120, 255);
+}
+
+#aaa {
+   margin-bottom: 30px;
+   width: 100%;
+   height: 700px;
+   background-color: saddlebrown;
+}
+
+/* -------------------------4--------------------------- */
+.about {
+   background-color:#f6f6f6;
+   padding:  2rem var(--paddeng);
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+}
+
+.container-images {
+   width: 35%;
+   height: 200px;
+}
+#img5{
+   width: 100%;
+   height: 100%;
+   
+}
+
+.about .container-images img {
+   width: 90;
+}
+.about .content-taxts{
+   width: 35%;
+}
+/* ----------------------5--------------------------- */
+
+
+
+.services{
+   background-color:#f6f6f6;
+   padding: 2rem var(--paddeng);
+}
+
+.text-center{
+   text-align: center;
+   justify-content: space-between;
+}
+
+.box{
+   display: flex;
+   justify-content: space-between;
+}
+
+.card{
+   width: 300px;
+   background-color: rgb(17, 184, 125);
+   border-radius: 20px;
+   padding: 1.3rem 2rem;
+   text-align: center;
+
+}
+
+.card em{
+   font-size: 3.12rem;
+   text-align: center;
+   color: #a30cc1;
+   margin: 2rem;
+}
+
+
+
