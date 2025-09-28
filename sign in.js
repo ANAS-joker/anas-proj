@@ -18,7 +18,7 @@ usernameRef.addEventListener("input",()=>{
         "border-color: #150f0fff; background-color: #ffc2c2;"
     }else{
         usernameRef.style.csstext=
-        "border-color:#34bd34; background-color: #c2ffc2";
+        "border-color:#34bd34; background-color: #292b29ff";
     }
 });
 passwordRef.addEventListener("input",()=>{
