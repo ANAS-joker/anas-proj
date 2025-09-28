@@ -15,7 +15,7 @@ let ispasswordValid=()=>{
 usernameRef.addEventListener("input",()=>{
     if(!isUsernameValid()) {
         messageRef.style.csstext=
-        "border-color: #fe2e2e; background-color: #ffc2c2;"
+        "border-color: #150f0fff; background-color: #ffc2c2;"
     }else{
         usernameRef.style.csstext=
         "border-color:#34bd34; background-color: #c2ffc2";
