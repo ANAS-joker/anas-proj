@@ -44,7 +44,7 @@ body{
     left: -5px;
     bottom: -5px;
     right: -5px;
-    background: linear-gradient(45deg,#0066ff,#020b24,#d400ff);
+    background: linear-gradient(45deg,#0066ff,#caceda,#d400ff);
     z-index: -1;
 }
 
