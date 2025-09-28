@@ -27,7 +27,7 @@ body{
 }
 
 .card .card-img img {
-    max-width: 100%;
+    max-width: 120%;
     height: 100%;
     opacity: 0.2;
     transition: 0.5s ease;
