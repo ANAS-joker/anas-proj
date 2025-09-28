@@ -83,7 +83,7 @@ body{
 .card{
     position: relative;
     width: 400px;
-    height: 300px;
+    height: 400px;
     margin: 20px;
     transition: 0.5 ;
     background: #050818;
