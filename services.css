@@ -10,7 +10,7 @@
 /* -----------------1------------------- */
 
 header {
-    background: linear-gradient(45deg,#0066ff,#020b24,#10e361);
+    background: linear-gradient(45deg,#000306,#020b24,#10e361);
     width: 100%;
     position: fixed;
     z-index: 999;
@@ -25,7 +25,7 @@ header {
 }
 .logo {
     text-decoration: none;
-    color: rgb(246, 255, 0);
+    color: rgb(33, 33, 28);
     font-weight: 700;
     font-size: 1.8em;
 
@@ -33,29 +33,29 @@ header {
 }
 .navigation a {
     text-decoration: none;
-    color: rgba(252, 252, 252, 0.91);
+    color: rgba(238, 162, 162, 0.91);
     font-weight: 500;
     font-size: 0.9em;
     padding-left: 20px;
     
 }
 .navigation a:hover {
-    color: #9f52c6cc;
+    color: #250435cc;
 }
 
 /* --------------------------2---------------- */
 
 .blog-content {
-    width: 100%;
+    width: 120%;
     padding: 2;
     background-color: transparent;
-    margin-top: 50px;
-    color: #0066ff;
+    margin-top: 70px;
+    color: #060a10;
   }
 
 #blog-name {
     
-    font-size: 45px;
+    font-size: 50px;
     text-transform: uppercase;
     text-align: center;
  }
@@ -63,8 +63,8 @@ header {
  #blog-lorem {
     /* background-color: cadetblue; */
     text-align: center;
-    font-size: 40px;
-    color: rgb(28, 234, 121);
+    font-size: 50px;
+    color: rgb(115, 50, 109);
  }
 
 
@@ -76,17 +76,17 @@ body{
     display: flex;
     justify-content: center;
     text-align: center;
-    background: #050818;
+    background: #b6bbd5;
     flex-wrap: wrap;
 }
 
 .card{
     position: relative;
-    width: 300px;
-    height: 300px;
-    margin: 20px;
+    width: 400px;
+    height: 400px;
+    margin: 30px;
     transition: 0.5 ;
-    background: #050818;
+    background: #472626;
     text-align: center;
 }
 .card .card-img {
@@ -115,7 +115,7 @@ body{
     left: -5px;
     bottom: -5px;
     right: -5px;
-    background: linear-gradient(45deg,#0066ff,#020b24,#00ff51);
+    background: linear-gradient(45deg,#273a57,#72788a,#47123b);
     z-index: -1;
 }
 
@@ -132,6 +132,6 @@ body{
 }
 
 .card .cont a {
-    color: #30c1da;
+    color: #324245;
     font-size: 30px;
 }
